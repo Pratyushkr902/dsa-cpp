@@ -1,0 +1,8 @@
+.DS_Store
+.vscode/
+.idea/
+build/
+*.o
+*.out
+*.exe
+a.out
